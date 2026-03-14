@@ -1,4 +1,4 @@
-# 🎬 MOvie Mood Map — Movie Emotion Classifier & Interactive Gradient Map
+# 🎬 Movie Mood Map — Movie Emotion Classifier & Interactive Gradient Map
 
 > Fine-tuned a transformer model to classify movie moods from plot descriptions, then visualized 1,000+ films as an interactive color-gradient tile map with real-time recommendations.
 
